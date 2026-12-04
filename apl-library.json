@@ -1,0 +1,20 @@
+{
+  "name": "junit2html",
+  "package": "junit2html",
+  "version": "1.0.0",
+  "title": "مكتبة junit2html — مكتبة junit2htmlreport للغة APL للغة APL",
+  "description": "مكتبة junit2htmlreport للغة APL. كلمات عربية للغة APL تلف حزمة junit2htmlreport.",
+  "entry": "junit2html_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "junit2html"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "junit2html"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-junit2html"
+}
