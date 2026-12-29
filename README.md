@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة junit2html للغة APL
 
 مكتبة junit2htmlreport للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `junit2htmlreport`.
